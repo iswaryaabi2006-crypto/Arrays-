@@ -7,5 +7,5 @@ my_array = array.array('i', [1, 2, 3, 4, 5])
 print(my_array[0])  # Output: 1
 
 # Modifying elements
-my_array[0] = 10
-print(my_array)  # Output: array('i', [10, 2, 3, 4, 5])
+my_array[0] = 50
+print(my_array)  # Output: array('i', [14, 3, 6, 4, 5])
